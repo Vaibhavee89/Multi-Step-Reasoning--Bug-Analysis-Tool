@@ -5,9 +5,9 @@ from pathlib import Path
 from typing import List, Optional
 from dotenv import load_dotenv
 
-from langchain.agents import AgentExecutor, create_react_agent
-from langchain.tools import Tool
-from langchain.prompts import PromptTemplate
+from langchain_classic.agents import AgentExecutor, create_react_agent
+from langchain_core.tools import Tool
+from langchain_core.prompts import PromptTemplate
 
 from .prompts import SYSTEM_PROMPT, REACT_PROMPT_TEMPLATE
 from ..tools.ast_analyzer import ASTAnalyzerTool
