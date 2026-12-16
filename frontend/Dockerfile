@@ -9,6 +9,7 @@ WORKDIR /app
 COPY package.json package-lock.json* ./
 
 # Install dependencies
+RUN npm install -g npm@11
 RUN npm ci --silent
 
 # Copy source code
